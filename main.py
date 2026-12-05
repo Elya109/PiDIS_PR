@@ -2,7 +2,7 @@ from registry import Registry
 
 def print_table(registry):
     # Ширины колонок
-    w_num, w_fio, w_role, w_extra, w_phone = 3, 28, 15, 15, 19
+    w_num, w_fio, w_role, w_extra, w_phone = 5, 28, 15, 15, 19
     
     print(f"{'№':>{w_num}}  {'ФИО':<{w_fio}} {'Роль':<{w_role}} "
           f"{'Группа/кафедра':<{w_extra}} {'Телефон':<{w_phone}}")
