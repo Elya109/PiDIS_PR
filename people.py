@@ -20,7 +20,7 @@ class Person:
     @staticmethod
     def validate_mail(raw):
         mail = raw.strip().lower()
-        # ИСПРАВЛЕНИЕ (Ошибка 2): проверка на пробелы внутри адреса
+        # Исправление (Ошибка 2): проверка на пробелы внутри адреса
         if " " in mail:
             raise AnketaError(f"Почта неверная: {mail}")
         if mail.count("@") != 1:
